@@ -1,0 +1,13 @@
+Bloomberg reported that quantum computing startup QuantumLeap Technologies is in talks for acquisition by IBM for an estimated $1.2B deal. The Boston-based company, which spun out of Harvard University's physics department in 2020, specializes in quantum error correction algorithms.
+
+QuantumLeap was co-founded by quantum physicist Dr. Lisa Rodriguez, who previously led IBM's quantum research division, and computer scientist Dr. James Park from Samsung's Advanced Institute of Technology. The company has raised $180M across three funding rounds, most recently a $90M Series C led by Google Ventures in January 2024.
+
+The startup employs 120 researchers and engineers across offices in Boston, London, and Tokyo. Their flagship product, QubitOS, is used by 15 Fortune 500 companies for optimization problems in logistics, drug discovery, and financial modeling. The platform achieved a 99.7% quantum gate fidelity rate in testing, significantly higher than competitors.
+
+Financial documents show QuantumLeap generated $25M in revenue during 2023, primarily from enterprise licensing and consulting services. The company's current burn rate is approximately $3.5M per month, with existing funding providing runway through late 2025.
+
+Key investors include Andreessen Horowitz ($45M across Series A and B), Intel Capital ($25M), and D-Wave Systems ($15M strategic investment). Notable angel investors include former Microsoft quantum computing head Dr. Michael Freedman and Nobel laureate Dr. Frank Wilczek.
+
+The acquisition would give IBM access to QuantumLeap's 47 granted patents in quantum error correction and their team of 25 PhD researchers. Dr. Rodriguez is expected to join IBM's quantum network leadership team, while Dr. Park will focus on hardware-software integration projects.
+
+Industry analysts value the quantum computing market at $1.9B in 2024, with projected growth to $8.5B by 2027, driven by applications in pharmaceuticals, aerospace, and cryptography.

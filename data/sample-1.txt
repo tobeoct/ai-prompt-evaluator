@@ -1,0 +1,11 @@
+TechFlow Ventures announced their $50M Series B funding round led by Silicon Valley Partners in March 2024. The San Francisco-based AI startup, founded by former Google engineer Sarah Chen and MIT researcher David Kumar in 2021, develops automated customer service solutions for enterprise clients.
+
+The company currently employs 85 people across engineering, sales, and operations departments, with plans to expand to 150 employees by year-end. TechFlow's monthly recurring revenue reached $2.3M in Q1 2024, representing 180% year-over-year growth.
+
+The funding round also included participation from Accel Partners ($8M), Bessemer Venture Partners ($5M), and angel investors including former Salesforce CTO Parker Harris ($2M). The company's pre-money valuation was set at $180M, bringing the post-money valuation to $230M.
+
+CEO Sarah Chen mentioned that TechFlow is burning approximately $1.2M monthly and expects the new funding to provide an 18-month runway. The company plans to use the capital to expand their engineering team, particularly in machine learning and natural language processing roles.
+
+TechFlow's main product, ChatBot Pro, serves over 200 enterprise customers including Microsoft, Shopify, and Zoom. The platform processed over 15 million customer interactions in 2023, with an average response time of 0.3 seconds and 94% customer satisfaction rate.
+
+Prior to this round, TechFlow raised a $8M Series A from Greylock Partners in September 2022, when the company had 25 employees and $400K monthly revenue. Co-founder David Kumar previously worked at DeepMind before joining MIT's Computer Science and Artificial Intelligence Laboratory (CSAIL).

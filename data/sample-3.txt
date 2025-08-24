@@ -1,0 +1,15 @@
+European fintech Paymi closed its Series A funding of €35M led by Index Ventures, with participation from existing investors Balderton Capital and Creandum. The Amsterdam-based startup, founded in 2022 by former Stripe executives Emma Johansson and Raj Patel, provides embedded payment infrastructure for marketplace platforms.
+
+The company processes over €500M in annual payment volume for 1,200+ marketplace clients across 28 European countries. Paymi's revenue grew 320% in 2023 to €12M, primarily from transaction fees averaging 2.1% of payment volume processed.
+
+CEO Emma Johansson previously served as Head of European Operations at Stripe, while CTO Raj Patel was Principal Engineer on Stripe's Connect platform. The founding team is completed by Head of Product Maria Santos, formerly Senior Product Manager at Adyen.
+
+Paymi currently employs 95 people, with 40 engineers, 25 in business development, 20 in operations, and 10 in finance and administration. The company plans to double headcount to 190 employees by Q4 2024, focusing on engineering and sales roles.
+
+The startup's monthly burn rate is €2.1M, giving them approximately 24 months of runway with the new funding. Previous funding includes a €8M seed round from Balderton Capital in March 2022 and a €3M pre-seed from angel investors including Adyen co-founder Pieter van der Does.
+
+Key product metrics show 99.97% payment success rate, average processing time of 1.2 seconds, and support for 45 payment methods including Buy Now Pay Later options from Klarna and Afterpay. The platform integrates with major e-commerce platforms including Shopify, WooCommerce, and Magento.
+
+Paymi competes with established players like Stripe Connect, PayPal's marketplace solutions, and European competitor Mangopay. The company differentiates through specialized compliance tools for EU regulations including PSD2 and GDPR, plus multi-currency settlement in 15 European currencies.
+
+Notable clients include fashion marketplace Vestiaire Collective, food delivery platform Deliveroo, and freelance platform Upwork. The company processed over 45 million transactions in 2023, with average transaction value of €87.
